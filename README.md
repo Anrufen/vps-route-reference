@@ -36,11 +36,18 @@
 | 日本东京 / 大阪 `SoftBank` | HostDare JP | `45.12.89.89` / `http://45.12.89.80/100mb.bin` | 双向流量计费；[HostDare 日本软银评测](https://www.vpsort.com/3229.html) |
 | 日本东京 `xTom (IIJ+SoftBank)` | GreenCloud JP | `http://91.200.242.41/100MB.test` / `https://ping.pw/` | 下节附本站真机生产长测数据；[3267 完整档案](https://www.vpsort.com/3267.html) |
 | 美国西雅图 `AS4837 / CMIN2` | Spartan Host SEA | `http://lg.sea.spartanhost.net/` (`104.37.29.141`) | 注意 2026-09~11 联通海缆拥堵提示；[斯巴达 2026 评测](https://www.vpsort.com/255.html) |
+| 香港 Equinix HK2 (`AS9312`) | GreenCloud HK DC1 | `45.128.220.22` / `2403:2c81:2000:2002::a` | 国际 10G BGP；东京实测 `44.70 ms` 0% 丢包 |
+| 香港 Equinix HK1 (`AS133752`) | GreenCloud HK DC2 | `43.249.36.49` / `2001:df1:801:a020::1` | 国际 10G BGP；东京实测 `45.38 ms` 0% 丢包 |
+| 香港 Equinix HK1 (`AS43969`) | HostHatch HK1 | `https://lg.hkg.hosthatch.com/` (`103.214.22.76`) | 亚太国际 BGP；东京实测 `44.62 ms` 0% 丢包 |
+| 香港 HKG1 (`AS26383`) | JustHost HKG1 | `http://91.149.237.213/1000MB.test` (`91.149.237.213`) | 国际不限流量；东京实测 `50.07 ms` 0% 丢包 |
+| 荷兰阿姆斯特丹 (`AS60404`) | LiteServer AMS5 | `https://lg-drn.liteserver.nl/` (`185.31.172.235`) | 400G 欧洲大盘/Ryzen 9950X；[LiteServer 深度评测](https://www.vpsort.com/3375.html) |
 
-> 更多多节点横向对比（包含搬瓦工 DC6/DC9/DC5 SLA、DMIT AN4/EB、VMISS 等客观参数对照）详见：
+> 更多多节点横向对比（包含搬瓦工 DC6/DC9/DC5 SLA、DMIT AN4/EB、VMISS 与存储盒子专题）详见：
 > - [2026 国外 VPS 推荐总榜](https://www.vpsort.com/vps-recommend)
 > - [2026 搬瓦工 vs DMIT 哪个好](https://www.vpsort.com/3351.html)
 > - [2026 日本 VPS 推荐（CN2 GIA / 软银 / IIJ）](https://www.vpsort.com/3352.html)
+> - [2026 LowEndTalk 黑五 VPS 促销全盘点与在售平替](https://www.vpsort.com/3379.html)
+> - [2026 国外 Storage Box 存储盒子对比与选型专题](https://www.vpsort.com/storage-box)
 
 ---
 
@@ -84,6 +91,7 @@ bash scripts/vps_quick_audit.sh
 ```
 
 - 安全隔离模板见：[docker/openclaw-hardened-compose.yml](./docker/openclaw-hardened-compose.yml)（强制 `127.0.0.1:18789:18789` 回环绑定 + `OPENCLAW_CONFIG_READONLY=1` + `mem_limit`）。
+- OpenClaw 2026 云端部署、Dashboard 安全访问与 4GB+ VPS 选型指南：[3369 完整教程](https://www.vpsort.com/3369.html)。
 - 完整 4GB+ 内存选型对比与 Tailscale / SSH 隧道接入教程见：[2026 跑 Claude Code / Codex / OpenClaw 与 Docker 的稳定 VPS 推荐与安全部署](https://www.vpsort.com/3354.html)。
 
 ---
