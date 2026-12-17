@@ -24,12 +24,14 @@
 
 ---
 
-## 二、 官方 Looking Glass 与公开测速参考点（2026-11 核对）
+## 二、 官方 Looking Glass 与公开测速参考点（2026-12 核对）
 
 下表仅收录公开可用的官方测速点与测试 IP，买前可先从本地宽带做 `ping / tracert / NextTrace` 验证：
 
 | 地区与线路 | 服务商 / 机房 | 官方 Looking Glass / 测试节点 | 备注与详测档案 |
 | :--- | :--- | :--- | :--- |
+| 美国洛杉矶 `CN2 GIA / 9929 / CMIN2` (`AS906`) | DMIT LAX.Pro / LAX.EB | `https://lg.dmit.sh/` (`179.255.100.100` / `179.255.150.150`) | 2026-12 实测 8 个 LG 节点 0% 丢包；[DMIT 2026 深度评测](https://www.vpsort.com/3411.html) |
+| 日本大阪 IIJ / 东京 TRI (`AS400464` / `AS979`) | VMISS JP | `167.88.186.140` (大阪 IIJ) / `154.36.156.145` (东京 TRI) | 加元月付直连；注意避开旧段 `38.47.96.1`；[VMISS 2026 评测](https://www.vpsort.com/3413.html) |
 | 美国洛杉矶 WebNX (`AS18450`) | GreenCloud LA | `64.185.232.162` / `2607:f2d8:6065:1000::1` (`greenping`) | 普通国际 BGP；详看 [绿云洛杉矶评测](https://www.vpsort.com/3174.html) |
 | 美国洛杉矶 DC03 (`ColoCrossing`) | RackNerd LAX03 | `https://lg-lax03.racknerd.com/` | 2026-05 原 DC02 停服迁出后的黑五美西主节点；[RackNerd 2026 黑五对比](https://www.vpsort.com/3209.html) |
 | 美国洛杉矶 `CERA/CN2 GIA` | HostDare LA | `185.186.146.8` | 三网回程 CN2 GIA / 9929 / CMIN2；[HostDare 洛杉矶评测](https://www.vpsort.com/204.html) |
@@ -42,12 +44,11 @@
 | 香港 HKG1 (`AS26383`) | JustHost HKG1 | `http://91.149.237.213/1000MB.test` (`91.149.237.213`) | 国际不限流量；东京实测 `50.07 ms` 0% 丢包 |
 | 荷兰阿姆斯特丹 (`AS60404`) | LiteServer AMS5 | `https://lg-drn.liteserver.nl/` (`185.31.172.235`) | 400G 欧洲大盘/Ryzen 9950X；[LiteServer 深度评测](https://www.vpsort.com/3375.html) |
 
-> 更多多节点横向对比（包含搬瓦工 DC6/DC9/DC5 SLA、DMIT AN4/EB、VMISS 与存储盒子专题）详见：
-> - [2026 国外 VPS 推荐总榜](https://www.vpsort.com/vps-recommend)
-> - [2026 搬瓦工 vs DMIT 哪个好](https://www.vpsort.com/3351.html)
-> - [2026 日本 VPS 推荐（CN2 GIA / 软银 / IIJ）](https://www.vpsort.com/3352.html)
-> - [2026 LowEndTalk 黑五 VPS 促销全盘点与在售平替](https://www.vpsort.com/3379.html)
-> - [2026 国外 Storage Box 存储盒子对比与选型专题](https://www.vpsort.com/storage-box)
+> 更多多节点横向对比、专题实测与自托管指南详见：
+> - [2026 国外 VPS 推荐总榜](https://www.vpsort.com/vps-recommend)｜[搬瓦工 vs DMIT 对比](https://www.vpsort.com/3351.html)｜[搬瓦工 IP 被墙排查与换 IP 规则](https://www.vpsort.com/3368.html)
+> - 地区实测：[香港 VPS 指南](https://www.vpsort.com/3387.html)｜[日本 VPS 推荐](https://www.vpsort.com/3352.html)｜[日本 vs 美国 VPS 实测对比](https://www.vpsort.com/3397.html)｜[新加坡 & 韩国 VPS 指南](https://www.vpsort.com/3403.html)
+> - 专项场景：[静态住宅 IP 与双 ISP VPS 选购指南](https://www.vpsort.com/3395.html)｜[国外 Windows VPS 推荐](https://www.vpsort.com/3399.html)｜[永久免费 VPS vs $15/年替代](https://www.vpsort.com/3401.html)｜[Storage Box 存储盒子专题](https://www.vpsort.com/storage-box)
+> - AI 与内网穿透：[GPU VPS vs OpenClaw 4G 算力对比](https://www.vpsort.com/3417.html)｜[Cloudflare Tunnel + NAT/纯 IPv6 VPS 玩法](https://www.vpsort.com/3415.html)｜[NGINX Proxy Manager 反代 OpenClaw 指南](https://www.vpsort.com/3239.html)｜[2026 LowEndTalk 黑五盘点](https://www.vpsort.com/3379.html)
 
 ---
 
